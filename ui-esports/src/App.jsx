@@ -241,11 +241,12 @@ function App() {
             </nav>
 
             <a 
-              href="https://discord.gg/uqMgRTkp6" 
+              href="https://discord.gg/sZD78exwK" 
               target="_blank" 
               rel="noopener noreferrer" 
               style={{ textDecoration: 'none' }}
             >
+              
               <span className="btn btn-cta-discord bg-gradient-logo font-orbitron" style={{ 
                 padding: isMobile ? '6px 12px' : '10px 20px', 
                 fontSize: isMobile ? '11px' : '13px',
